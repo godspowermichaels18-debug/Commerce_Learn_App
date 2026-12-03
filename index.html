@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10243d">
+<meta name="description" content="An interactive, comprehensive Commerce learning app by Nduke-Abasi God'spower.M">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<title>Commerce — Complete Learning App</title>
+</head>
+<body>
+<header class="topbar">
+  <button class="brand" id="homeBtn" aria-label="Go to dashboard"><span class="brand-mark">C</span><span><b>COMMERCE</b><small>COMPLETE LEARNING APP</small></span></button>
+  <div class="top-actions"><button class="icon-btn" id="installBtn" hidden>Install app</button><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button></div>
+</header>
+<div class="app-shell">
+<aside class="sidebar">
+  <div class="profile"><div class="avatar">C</div><div><b>Your learning space</b><small>Learn at your own pace</small></div></div>
+  <nav>
+    <button class="nav-item active" data-view="dashboard">⌂ <span>Dashboard</span></button>
+    <button class="nav-item" data-view="course">▤ <span>Course library</span></button>
+    <button class="nav-item" data-view="quiz">✓ <span>Test yourself</span></button>
+    <button class="nav-item" data-view="flashcards">▣ <span>Flashcards</span></button>
+    <button class="nav-item" data-view="bookmarks">☆ <span>Bookmarks</span></button>
+    <button class="nav-item" data-view="notes">✎ <span>My notes</span></button>
+    <button class="nav-item" data-view="references">⌕ <span>References</span></button>
+  </nav>
+  <div class="sidebar-foot"><small>AUTHORED BY</small><b>Nduke-Abasi God'spower.M</b><small>Educational Learning Edition</small></div>
+</aside>
+<main id="main" class="main-content">
+<section id="dashboardView" class="view active">
+  <div class="hero">
+    <div class="hero-copy"><span class="eyebrow">YOUR COMMERCE CLASSROOM</span><h1>Understand commerce.<br><em>Think commercially.</em></h1><p>A structured journey from the foundations of trade to modern business, finance and digital markets.</p><button class="primary-btn" id="continueBtn">Continue learning <span>→</span></button></div>
+    <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="book-illustration"><div class="book-spine"></div><strong>COM<br>MERCE</strong><small>LEARN • APPLY • GROW</small></div><span class="float-tag tag-a">TRADE</span><span class="float-tag tag-b">FINANCE</span><span class="float-tag tag-c">MARKETS</span></div>
+  </div>
+  <div class="stats-grid">
+    <article class="stat-card"><span>Learning modules</span><b id="moduleCount">14</b><small>Structured subject areas</small></article>
+    <article class="stat-card"><span>Lessons available</span><b id="lessonCount">45</b><small>Learn topic by topic</small></article>
+    <article class="stat-card"><span>Lessons completed</span><b id="completedCount">0</b><small id="completionText">Your progress starts here</small></article>
+    <article class="stat-card"><span>Saved lessons</span><b id="savedCount">0</b><small>Bookmarks for later</small></article>
+  </div>
+  <div class="section-heading"><div><span class="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h2>Explore your course</h2></div><button class="text-btn" data-goto="course">View all modules →</button></div>
+  <div id="moduleCards" class="module-grid"></div>
+  <div class="tip-banner"><span class="tip-icon">✦</span><div><b>Study tip</b><p>After each lesson, explain the idea in your own words and connect it to a business you know.</p></div></div>
+</section>
+<section id="courseView" class="view">
+  <div class="page-heading"><span class="eyebrow">THE LEARNING LIBRARY</span><h1>Course modules</h1><p>Move from core ideas to practical commercial decisions.</p></div>
+  <div class="search-row"><input id="searchInput" type="search" placeholder="Search lessons, terms or topics…" aria-label="Search lessons"><span id="searchCount"></span></div>
+  <div id="courseList" class="course-list"></div>
+</section>
+<section id="lessonView" class="view">
+  <button class="back-link" id="backToCourse">← Back to course</button>
+  <div id="lessonContent"></div>
+</section>
+<section id="quizView" class="view">
+  <div class="page-heading"><span class="eyebrow">CHECK YOUR UNDERSTANDING</span><h1>Test yourself</h1><p>Choose an answer, submit, and read the explanation.</p></div>
+  <div class="quiz-panel" id="quizPanel"></div>
+</section>
+<section id="flashcardsView" class="view">
+  <div class="page-heading"><span class="eyebrow">ACTIVE RECALL</span><h1>Flashcards</h1><p>Try to recall the meaning before revealing the answer.</p></div>
+  <div class="flashcard-wrap"><div class="flashcard" id="flashcard"><span class="eyebrow">TERM</span><h2 id="flashTerm">Commerce</h2><p id="flashAnswer" hidden>Trade and the aids that make trade possible.</p><button id="revealFlash" class="primary-btn">Reveal answer</button></div><div class="flash-controls"><button class="secondary-btn" id="prevFlash">← Previous</button><span id="flashIndex">1 / 10</span><button class="secondary-btn" id="nextFlash">Next →</button></div></div>
+</section>
+<section id="bookmarksView" class="view"><div class="page-heading"><span class="eyebrow">YOUR SAVED MATERIAL</span><h1>Bookmarks</h1><p>Lessons you marked to revisit.</p></div><div id="bookmarkList" class="course-list"></div></section>
+<section id="notesView" class="view"><div class="page-heading"><span class="eyebrow">YOUR PERSONAL STUDY NOTES</span><h1>My notes</h1><p>Notes are saved on this device in this browser.</p></div><div class="notes-panel"><label for="notesArea">Study notes</label><textarea id="notesArea" placeholder="Write definitions, examples, questions or reminders here…"></textarea><div class="notes-footer"><span id="notesStatus">Saved locally on this device</span><button class="primary-btn" id="saveNotes">Save notes</button></div></div></section>
+<section id="referencesView" class="view"><div class="page-heading"><span class="eyebrow">GO BEYOND THE LESSONS</span><h1>References and further reading</h1><p>Use official and established educational sources to deepen your understanding. Check the latest editions and rules.</p></div><div class="reference-list" id="referenceList"></div><div class="disclaimer"><b>Learning note</b><p>This app is an educational resource, not legal, tax, investment or professional financial advice. Laws, rates, procedures and institutional responsibilities can change. Confirm current requirements with the relevant official authority or a qualified professional.</p></div></section>
+</main>
+</div>
+<footer class="footer">COMMERCE: A COMPLETE TEXTBOOK <span>•</span> Authored by Nduke-Abasi God'spower.M</footer>
+<script src="app.js"></script>
+</body></html>

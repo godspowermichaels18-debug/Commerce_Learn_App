@@ -1,0 +1,17 @@
+{
+  "name": "Commerce \u2014 Complete Learning App",
+  "short_name": "Commerce",
+  "description": "An interactive Commerce course by Nduke-Abasi God'spower.M",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#10243d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
